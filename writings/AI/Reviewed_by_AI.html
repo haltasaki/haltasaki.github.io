@@ -7,11 +7,19 @@
   <meta name="description" content="AI reviews of preprints that caught the attention of Hal Tasaki, with the prompts used to generate them.">
   <title>Reviewed by AI</title>
   <link rel="stylesheet" href="E.css" type="text/css">
+  <style>
+    a:target, p:target > strong { background-color: #fff4bf; }
+  </style>
 
 </head>
 <body>
 
- <p align="right"><SMALL><a href="https://haltasaki.github.io/">Hal Tasaki's main web page</a></small></p>
+  <nav aria-label="Breadcrumb">
+    <p align="right"><small>
+      <a href="https://haltasaki.github.io/">Hal Tasaki's main web page</a> /
+      <a href="index.html">AI&nbsp;and&nbsp;Mathematical&nbsp;Physics</a>
+    </small></p>
+  </nav>
 
   <main>
     <h1>Reviewed by AI</h1>
@@ -52,8 +60,7 @@
     <p>
       I do not necessarily agree with Astra's assessment. Please bear in mind
       that when Astra tells you that the authors have made a mistake, it may
-      well be Astra that has made the mistake! If you find an error in a
-      review, I would be grateful if you would let me know.
+      well be Astra that has made the mistake!
     </p>
 
     <h2>Prompts</h2>
@@ -75,26 +82,34 @@
       should I look, and why?&rdquo;</i>
     </p>
 
-    <ol>
-      <li id="ising">
-        Jinzheng Li, Yuqi Li, Yidi Qi, and Hao-Yu Sun,
-        <a href="https://github.com/DavetheSlayer/3d-ising-formalization-evidence/blob/7684b6cec54a9375f7e52d24d1ed847e0a1ce588/Ising-Galois.pdf"><cite>An exact solution to the three-dimensional Ising model: the arithmetic construction</cite></a>
-        (preprint on GitHub).
-        <br>
-        <a href="Reviewed_by_AI/Review-Ising-Galois-7684b6c.pdf">AI review (PDF, 18 pages)</a>
-        <br>
-        <small>Prompt A, version 1.2 &nbsp; / &nbsp; Codex Astra 6.3 Ultra</small>
-      </li>
-      <li id="hubbard">
-        Ansh Mishra and Aryan Senthilkumar,
-        <a href="https://arxiv.org/abs/2612.23527v2"><cite>N&eacute;el order at strong coupling in the half-filled Hubbard model</cite></a>
-        (arXiv:2612.23527v2).
-        <br>
-        <a href="Reviewed_by_AI/Review-2612.23527v2.pdf">AI review (PDF, 25 pages)</a>
-        <br>
-        <small>Prompt A, version 1.2 &nbsp; / &nbsp; Codex Astra 6.3 Ultra</small>
-      </li>
-    </ol>
+    <!-- Keep each number with its entry, even if the order changes. -->
+    <p id="ising">
+      <strong><a id="001" href="#001">[001] The three-dimensional Ising model</a></strong>
+      <br>
+      Jinzheng Li, Yuqi Li, Yidi Qi, and Hao-Yu Sun,
+      <a href="https://github.com/DavetheSlayer/3d-ising-formalization-evidence/blob/7684b6cec54a9375f7e52d24d1ed847e0a1ce588/Ising-Galois.pdf"><cite>An exact solution to the three-dimensional Ising model: the arithmetic construction</cite></a>
+      (preprint on GitHub).
+      <br>
+      <a href="Reviewed_by_AI/Review-Ising-Galois-7684b6c.pdf">AI review (PDF, 18 pages)</a>
+      <br>
+      <small>Prompt A, version 1.2 &nbsp; / &nbsp; Codex Astra 6.3 Ultra</small>
+    </p>
+
+    <p id="hubbard">
+      <strong><a id="002" href="#002">[002] N&eacute;el order in the Hubbard model</a></strong>
+      <br>
+      Ansh Mishra and Aryan Senthilkumar,
+      <a href="https://arxiv.org/abs/2612.23527v2"><cite>N&eacute;el order at strong coupling in the half-filled Hubbard model</cite></a>
+      (arXiv:2612.23527v2).
+      <br>
+      <a href="Reviewed_by_AI/Review-2612.23527v2.pdf">AI review (PDF, 25 pages)</a>
+      <br>
+      <small>Prompt A, version 1.2 &nbsp; / &nbsp; Codex Astra 6.3 Ultra</small>
+    </p>
+
+    <p><small>To share a link to an individual entry, copy the link from
+    its numbered heading.</small></p>
+
   </main>
 
 </body>
