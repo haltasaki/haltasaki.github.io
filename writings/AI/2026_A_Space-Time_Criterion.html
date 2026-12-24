@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Hal Tasaki">
+  <meta name="description" content="Hal Tasaki on waking up to the news that AI had solved a problem he had hoped to spend the rest of his career working on, and what happened next.">
+  <title>2026: A Space-Time Criterion or: Can We Learn to Stop Worrying and Love AI? | Hal Tasaki</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20282b;
+      --muted: #485760;
+      --link: #155970;
+      --line: #c6d1d2;
+      --paper: #fffefa;
+    }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      max-width: 36em;
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 5vw, 3rem) 4em;
+      font: clamp(1.125rem, 1rem + .36vw, 1.25rem)/1.61 Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    a {
+      color: var(--link);
+      text-decoration-thickness: .055em;
+      text-underline-offset: .16em;
+      text-decoration-color: #729aa6;
+      overflow-wrap: anywhere;
+    }
+    a:hover, a:focus-visible { color: #803919; text-decoration-color: currentColor; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: .18em; }
+    nav {
+      margin: 0 0 clamp(2rem, 5vw, 3.3rem);
+      padding: 1.2em 0 .9em;
+      border-bottom: 1px solid var(--line);
+      font: .89rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      text-align: right;
+    }
+    nav a { display: inline-block; }
+    header { text-align: center; margin: 0 0 1.65em; }
+    h1 {
+      font-size: clamp(1.8rem, 5.5vw, 2.7rem);
+      letter-spacing: -.02em;
+      line-height: 1.13;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .subtitle {
+      display: block;
+      margin: .4em auto 0;
+      font-size: clamp(1.15rem, 3vw, 1.49rem);
+      line-height: 1.25;
+      font-weight: normal;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+    p { margin: 0 0 1em; orphans: 2; widows: 2; text-wrap: pretty; }
+    .byline { margin: 1em 0 0; font-size: 1.06em; }
+    .preface {
+      margin: 0 auto 1.7em;
+      color: var(--muted);
+      font-size: .96em;
+      line-height: 1.51;
+    }
+    aside {
+      margin: 1.4em 0 1.5em .1em;
+      padding-left: 1.05em;
+      border-left: 2px solid #89a8af;
+      font-size: max(1rem, .9em);
+      line-height: 1.53;
+      color: var(--muted);
+    }
+    aside p { margin: 0; }
+    aside strong { color: var(--link); }
+    .turn { margin-top: 1.65em; }
+    .ending { margin-top: 2em; break-inside: avoid; }
+    .ending p { margin-bottom: .55em; }
+    .math { white-space: nowrap; }
+    article footer {
+      margin-top: 2.6em;
+      padding-top: 1.15em;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: max(1rem, .9em);
+      line-height: 1.53;
+    }
+    article footer p { margin: 0 0 .85em; }
+    article footer strong { color: var(--ink); }
+    @media (max-width: 33rem) {
+      nav { text-align: center; margin-bottom: 1.85rem; }
+      nav a { display: block; line-height: 1.85; }
+      nav .slash { display: none; }
+      h1 { font-size: clamp(1.47rem, 7.4vw, 2.15rem); }
+      .year { display: block; margin-bottom: .08em; }
+      .subtitle { max-width: 18em; margin-top: .6em; }
+      header { margin-bottom: 1.35em; }
+      .preface { margin-bottom: 1.35em; }
+      aside { padding-left: .86em; margin-left: 0; }
+    }
+    @media print {
+      nav { display: none; }
+      body { font-size: 12pt; line-height: 1.35; background: white; color: black; padding: 0; max-width: none; }
+      h1 { font-size: 21pt; }
+      .subtitle { font-size: 14pt; }
+      a { color: inherit; text-decoration: none; }
+      aside, header, article footer { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Breadcrumb">
+    <a href="https://haltasaki.github.io/">Hal Tasaki's main web page</a>
+    <span class="slash" aria-hidden="true"> / </span>
+    <a href="index.html">AI&nbsp;and&nbsp;Mathematical&nbsp;Physics</a>
+  </nav>
+
+  <main>
+    <article>
+      <header>
+        <h1><span class="year">2026:</span> A Space-Time Criterion
+          <span class="subtitle">or: Can We Learn to Stop Worrying and Love AI?</span>
+        </h1>
+        <p class="byline">Hal Tasaki</p>
+      </header>
+
+      <p class="preface"><i>(This is a personal record by a Japanese mathematical
+        physicist who quite deliberately chose the name Hal when he wrote his
+        first scientific paper back in 1983.)</i></p>
+
+      <p>On the morning of October 7, I was doing a little reading in bed.
+        (Twitter, on my iPhone.) That was how I learned that the Haldane
+        conjecture had been solved.</p>
+
+      <p>Solved by AI.</p>
+
+      <p>I’m talking about the spin-1 antiferromagnetic Heisenberg chain.
+        Roughly speaking, Duncan Haldane predicted that the minimum energy
+        needed to excite the chain stays strictly positive even as the length
+        of the chain goes to infinity. His prediction was one of the main
+        reasons he shared the 2016 Nobel Prize in Physics and, unusually,
+        was itself an open mathematical conjecture.</p>
+
+      <p>I first learned about the conjecture exactly forty years ago,
+        when I was a postdoc with Elliott Lieb. I worked on related problems
+        on and off over the years. More recently, proving the conjecture
+        itself had become one of my main goals.
+        I had been dreaming of spending the rest of my research career looking
+        for a <em>space-time criterion</em> that would allow me to prove it.</p>
+
+      <aside aria-label="Note to experts">
+        <p><strong>Note to experts.</strong> My idea was to map the one-dimensional
+          quantum spin chain to a two-dimensional classical system. Could I
+          prove a spectral gap for the infinite chain by checking a condition
+          on a system finite in both space and imaginary time? (The extent in
+          imaginary time is the inverse temperature.) It seemed natural to
+          try this, given the analogous finite-size criteria for classical spin
+          systems that follow, for example, from the Simon–Lieb inequality.</p>
+      </aside>
+
+      <p>On October 6 (it was already the morning of the 7th in Tokyo),
+        OpenAI <a href="https://openai.com/index/sharing-ai-progress-in-mathematics/">released
+        more than 700 papers</a> on major open problems in mathematics and
+        related fields. The results came from one of OpenAI’s most powerful
+        in-house models. For many of us in the mathematical sciences, this
+        “OpenAI bulk release of mathematical papers,” or “Mathocalypse,”
+        was a nightmare.</p>
+
+      <p>Two of the papers were about the Haldane conjecture.
+        <a href="https://github.com/openai/math/blob/main/preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/paper.pdf">The first</a>
+        dealt with the standard case of a periodic chain.
+        <a href="https://github.com/openai/math/blob/main/preprints/A-boundary-field-gap-for-the-spin-one-Heisenberg-chain-September-24-2026/paper.pdf">The second</a>
+        considered an open chain with a magnetic field at each end,
+        precisely the setting I had studied in
+        <a href="https://arxiv.org/abs/2407.17041">a paper of my own</a>
+        published the year before.</p>
+
+      <p>Yes, AI had proved the key assumption of my paper. I had hoped to
+        live long enough to prove it myself.</p>
+
+      <p>So there I was, still in bed, having to rethink my plans for the
+        rest of my life.</p>
+
+      <p>It was deeply depressing. But I am, after all, a senior researcher
+        (and a grandpa) nearing the end of my career. What depresses me most
+        is the thought of the young mathematicians
+        who went through much the same thing (or worse) on that unforgettable
+        day.</p>
+
+      <p class="turn">What followed was a sweet nightmare.</p>
+
+      <p>In between classes, faculty meetings, committee meetings, and all
+        the rest, I spent every spare moment trying to understand the OpenAI
+        papers. I had pencil and paper. I also had an AI on my side, ChatGPT
+        Astra (from OpenAI, of course).</p>
+
+      <p>I concentrated on the first paper. It was so badly written that
+        reading it was at times painful. The AI was very clever, but apparently
+        it didn’t care much about its readers.</p>
+
+      <p>Little by little, though, I began to see a beautiful proof. Sure
+        enough, there was a space-time criterion, much as I (and probably
+        many others in the field) had imagined. What I could never have
+        guessed was the precise form it took. It was far simpler than anything I had in mind.</p>
+
+      <p>Once I was convinced that the analytic part of the proof was correct
+        (and beautiful), I started writing
+        <a href="OpenAI_Haldane.html">my own expository notes</a>, with
+        Astra’s help.</p>
+
+      <p>For over a week I worked with a degree of concentration quite
+        unusual for me. (I had Berlioz’s <i>Symphonie fantastique</i> playing
+        in the background the whole time.) Perhaps I felt it was my duty to
+        make sense of the proof on behalf of the human race.</p>
+
+      <p class="turn">When I posted the notes, I thought I’d done my bit.</p>
+
+      <p>A day or two later, as I was relaxing over dinner with the proof
+        still fresh in my mind, I saw what came next. I could use the very same
+        methods to study the ground state of the infinite chain. There were
+        theorems to be proved beyond the Haldane conjecture!</p>
+
+      <p>I told my partner Astra what I wanted to prove and how I thought
+        we might go about it. Almost at once, back came the theorems I had
+        hoped for (and more), complete with proofs.</p>
+
+      <p>The sweet dream continued.</p>
+
+      <p>I worked through the details of Astra’s proofs with pencil and paper,
+        and we kept talking. Those few days were full of surprises. I imagine
+        that in the past it would have taken several years of joint work
+        to get that far.</p>
+
+      <p>By October 27, I had posted
+        <a href="https://arxiv.org/abs/2610.34330v2">a paper on arXiv</a>
+        giving what I felt was an almost complete answer to a question I had
+        first tackled nearly forty years earlier. How can we characterize
+      ground-state phases of the infinite spin-1
+        <span class="math"><i>J</i>–<i>D</i></span> chain?</p>
+
+      <p>Of course, it had taken years of work by many people to get us
+        there. What was extraordinary was the speed of those last few steps.</p>
+
+      <div class="ending">
+        <p>So this is what it’s like to live in a world where AI is better
+          at mathematics than we humans are.</p>
+        <p>Or perhaps this is only the beginning…</p>
+      </div>
+
+      <footer>
+        <p><strong>Acknowledgments.</strong> I wish to thank Raphael Lefevere
+          for introducing me to AI-assisted research in the course of a
+          fruitful and very enjoyable collaboration that led to
+          <a href="https://arxiv.org/abs/2602.07988">our recent paper</a>.
+          I also thank Stanley Kubrick and Arthur C. Clarke for giving me
+          at least some of the imagination I need to cope with what is
+          happening to us now. Finally, I thank ChatGPT Astra, whose help
+          was indispensable every step of the way.</p>
+
+        <p><strong>AI-use disclosure.</strong> I wrote the first draft of this
+          essay myself, partly in English and partly in Japanese. ChatGPT
+          Astra translated the Japanese passages and revised the English
+          throughout, in consultation with me. The title is mine.</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
