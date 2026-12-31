@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Hal Tasaki">
+  <meta name="description" content="Hal Tasaki on the Mathocalypse, Borges’s Library of Babel, and the question of whom to invite to give a seminar.">
+  <title>The Math Library of Babel: Mathematical Physics and AI at the End of 2026 | Hal Tasaki</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #20282b;
+      --muted: #485760;
+      --link: #155970;
+      --line: #c6d1d2;
+      --paper: #fffefa;
+    }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    body {
+      max-width: 36em;
+      margin: 0 auto;
+      padding: 0 clamp(1.25rem, 5vw, 3rem) 4em;
+      font: clamp(1.125rem, 1rem + .36vw, 1.25rem)/1.61 Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--paper);
+    }
+    a {
+      color: var(--link);
+      text-decoration-thickness: .055em;
+      text-underline-offset: .16em;
+      text-decoration-color: #729aa6;
+      overflow-wrap: anywhere;
+    }
+    a:hover, a:focus-visible { color: #803919; text-decoration-color: currentColor; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: .18em; }
+    nav {
+      margin: 0 0 clamp(2rem, 5vw, 3.3rem);
+      padding: 1.2em 0 .9em;
+      border-bottom: 1px solid var(--line);
+      font: .89rem/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      text-align: right;
+    }
+    nav a { display: inline-block; }
+    header { text-align: center; margin: 0 0 1.65em; }
+    h1 {
+      font-size: clamp(1.8rem, 5.5vw, 2.7rem);
+      letter-spacing: -.02em;
+      line-height: 1.13;
+      margin: 0;
+      text-wrap: balance;
+    }
+    .subtitle {
+      display: block;
+      margin: .4em auto 0;
+      font-size: clamp(1.15rem, 3vw, 1.49rem);
+      line-height: 1.25;
+      font-weight: normal;
+      letter-spacing: 0;
+      text-wrap: balance;
+    }
+    p { margin: 0 0 1em; orphans: 2; widows: 2; text-wrap: pretty; }
+    .byline { margin: 1em 0 0; font-size: 1.06em; }
+    header time {
+      display: block;
+      margin-top: .15em;
+      font-size: max(1rem, .86em);
+      color: var(--muted);
+    }
+    aside {
+      margin: 1.4em 0 1.5em .1em;
+      padding-left: 1.05em;
+      border-left: 2px solid #89a8af;
+      font-size: max(1rem, .9em);
+      line-height: 1.53;
+      color: var(--muted);
+    }
+    aside p { margin: 0; }
+    aside strong { color: var(--link); }
+    .reference {
+      font-size: .85em;
+      color: var(--muted);
+    }
+    .turn { margin-top: 1.65em; }
+    .ending { margin-top: 2em; break-inside: avoid; }
+    .ending p { margin-bottom: .55em; }
+    hr {
+      width: 4.25em;
+      margin: 2em auto;
+      border: 0;
+      border-top: 1px solid #a4b9bc;
+    }
+    aside p + p { margin-top: .8em; }
+    .subtitle span { display: inline-block; }
+    article footer {
+      margin-top: 2.6em;
+      padding-top: 1.15em;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: max(1rem, .9em);
+      line-height: 1.53;
+    }
+    article footer p { margin: 0 0 .85em; }
+    article footer strong { color: var(--ink); }
+    @media (max-width: 33rem) {
+      nav { text-align: center; margin-bottom: 1.85rem; }
+      nav a { display: block; line-height: 1.85; }
+      nav .slash { display: none; }
+      h1 { font-size: clamp(1.32rem, 6.7vw, 2.15rem); }
+      .subtitle { max-width: 18em; margin-top: .6em; }
+      header { margin-bottom: 1.35em; }
+      aside { padding-left: .86em; margin-left: 0; }
+    }
+    @media print {
+      nav { display: none; }
+      body { font-size: 12pt; line-height: 1.35; background: white; color: black; padding: 0; max-width: none; }
+      h1 { font-size: 21pt; }
+      .subtitle { font-size: 14pt; }
+      a { color: inherit; text-decoration: none; }
+      aside, header, article footer, .ending { break-inside: avoid; }
+      hr { margin: 1.4em auto; break-after: avoid; }
+      .turn { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <nav aria-label="Breadcrumb">
+    <a href="https://haltasaki.github.io/">Hal Tasaki's main web page</a>
+    <span class="slash" aria-hidden="true"> / </span>
+    <a href="index.html">AI&nbsp;and&nbsp;Mathematical&nbsp;Physics</a>
+  </nav>
+
+  <main>
+    <article>
+      <header>
+        <h1>The Math Library of Babel
+          <span class="subtitle"><span>Mathematical Physics and AI</span>
+            <span>at the End of 2026</span></span>
+        </h1>
+        <p class="byline">Hal Tasaki</p>
+        <time datetime="2026-12-31">December 31, 2026</time>
+      </header>
+
+      <p>I have no doubt that 2026 marked a turning point (or the beginning
+        of one) in the history of mathematics on this planet. We seem to
+        have at least two proofs of the Riemann hypothesis by now,
+        <a href="https://alpo.ge/remark.pdf">one with the help of AI</a> and
+        <a href="https://github.com/openai/math/blob/main/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/paper.pdf">one by AI alone</a>.
+        So many other fundamental conjectures have been settled that I
+        can no longer remember them all.</p>
+
+      <p>But for many of us in the mathematical sciences, the event of the
+        year was the “Mathocalypse” of October 6. On that day, OpenAI
+        <a href="https://openai.com/index/sharing-ai-progress-in-mathematics/">released over 700 rather unpolished papers</a>
+        on important open problems in mathematics. That unforgettable day
+        put an end to quite a few dream projects and (much worse) to quite
+        a few promising projects already well under way.</p>
+
+      <p>I wrote about what happened to the Haldane conjecture (and to me)
+        in a short essay,
+        “<a href="2026_A_Space-Time_Criterion.html">2026: A Space-Time Criterion</a>.”
+        Needless to say, the essay is already out of date. (I posted it a
+        week ago.)</p>
+
+      <p>As far as the mathematics goes, much stronger results have
+        been proved, fortunately, by a human friend of mine. I just learned
+        that the preprint is now out. <a href="https://arxiv.org/abs/2612.48330"
+        aria-label="Voilà! Stefan Teufel’s preprint on arXiv">Voilà!</a></p>
+
+      <p>As for what’s happening to us in the mathematical community,
+        things are changing much too fast. My thoughts meander (like a
+        restless wind) and never seem to settle anywhere.</p>
+
+      <hr>
+
+      <p>I was deeply depressed at the sight of those 700 papers that had
+        appeared overnight. But I soon began to think (or tried to
+        think) that we could digest the whole lot and go on to do something
+        new. And with the help of ChatGPT Astra, I <em>did</em> digest
+        <a href="OpenAI_Haldane.html">at least one of them</a>, and I
+        <em>did</em> go on to <a href="https://arxiv.org/abs/2610.34330v2">prove some new theorems</a>.</p>
+
+      <p>But of course I knew, as you may have guessed from the way I ended
+        the essay, that this was only part of the story. A more capable AI
+        (or perhaps the same AI with a little more prompting) could have
+        done everything I did, and more.</p>
+
+      <p>My other worry was purely quantitative. We might be able to cope
+        with 700 papers. We’d have a hard time with 7,000. With 70,000
+        we wouldn’t stand a chance.</p>
+
+      <p>So it gave me quite a scare when I heard that
+        <a href="https://openai.com/index/introducing-gpt-6-3-astra/">GPT-6.3 Astra</a>,
+        released on December 11, might be about as good at mathematics as
+        the unnamed model that had brought about the Mathocalypse.
+        If so, anyone who could afford $200 a month could now work with
+        what had been, until very recently, the best mathematician on the
+        planet.</p>
+
+      <p>We could now have a Mathocalypse anywhere in the world, every day.</p>
+
+      <p>And I think it’s happening, here and there, on a much larger
+        scale than I had expected. There are now quite a few websites that
+        list open problems in the mathematical sciences. Some even supply
+        prompts that you can copy and paste into a chat with your favorite
+        AI. (Please don’t do that!)</p>
+
+      <p>Many of my colleagues have been getting emails from nonspecialists
+        (sometimes high school students) informing them that one of their
+        conjectures has been proved. So have I.</p>
+
+      <p>Without looking very hard, one comes across an enormous number of
+        papers that appear to have been written entirely by AI and never
+        read by a single human being (including the “authors”).
+        And some of them really do contain important results, occasionally
+        even breakthroughs, in fields close to my own.</p>
+
+      <p>I don’t quite see what one gets out of spending time and money
+        producing a “paper” on a mathematical problem one may know very
+        little about. At any rate, the papers pile up on sites like
+        <a href="https://hexagonmath.org/">Hexagon</a> and
+        <a href="https://zenodo.org/">Zenodo</a>, many of them read,
+        I suspect, only by other AIs. (I’ve never tried to count the
+        papers. I’d have to count pretty fast.)</p>
+
+      <p>If this goes on, by the time we notice what’s happening, we may
+        already be living in a world where every conceivable problem
+        (within the reach of the best AI of the day) has been solved
+        and the solution is sitting somewhere on the internet. It’s
+        getting to be very much like Borges’s Library of Babel, where
+        everything has already been written.</p>
+
+      <aside aria-label="Note to readers of Borges">
+        <p><strong>Note to readers of Borges (I hope there are many).</strong>
+          At the time of the Mathocalypse, someone did compare it to the
+          Library of Babel. My own feeling was that we were still a long
+          way from Babel. After all, there were <em>only</em> 700 papers!</p>
+
+        <p>The story that came to mind as I read and gradually made sense
+          of OpenAI’s proofs was “Tlön, Uqbar, Orbis Tertius.” I felt as
+          though I’d suddenly been given a glimpse of the intellectual
+          life of another planet. The difference was that Borges begins
+          quietly enough, with a mirror and an encyclopedia. In our case
+          the whole thing began with an explosion.</p>
+
+        <p>But yes, as time goes by, especially since the release of
+          GPT-6.3 Astra, it’s looking more and more like the Library of
+          Babel. Come to think of it, ours is much better (or worse).
+          Most of the papers in our library, I suspect, are at least
+          mathematically correct.</p>
+      </aside>
+
+      <p>I should perhaps explain why many of us don’t regard the mere
+        accumulation of all these papers as a scientific achievement.</p>
+
+      <p>Before 2025, even a paper of no great importance (and there were
+        plenty of those) was usually part of a collective effort to
+        understand something. Somewhere in the world there was a group
+        of people actively interested in that particular question.
+        And there were, of course, the authors, who were generally quite
+        excited about what they had done.</p>
+
+      <p>When we came across an interesting paper, we’d study it carefully.
+        If we were sufficiently impressed, we’d get in touch with the
+        authors and perhaps invite one of them to give a seminar. We could
+        then spend hours discussing the work and where it might lead.</p>
+
+      <p>Now suppose nobody has read the paper. Who do we invite to give
+        the seminar? The person who typed in the prompt (or copied and
+        pasted it)?</p>
+
+      <p class="turn">Let’s say this bit of science fiction comes true.
+        Here we are, living in the Math Library of Babel. What are we
+        in the mathematical sciences to do?</p>
+
+      <p>One thing we can do (and this is what I did) is to pick
+        out an AI-generated paper that interests us and try to understand
+        it. These papers are generally badly written and hard to read.
+        They often fail to mention important earlier work that has a great
+        deal to do with the problem at hand.</p>
+
+      <p>Once we’ve understood the proof, we can write our own account of
+        it, putting the result in context and explaining the argument in a
+        way that other human beings can follow. Writing such an account
+        may give us ideas for further research. Reading it may do the
+        same for others (human or AI).
+        <small class="reference">(I recommend
+          <a href="https://proofsandprompts.com/2026/11/02/please-stop-writing-papers-there-is-another-way/"
+             title="Please STOP writing papers! (there is another way)">Mathieu Lewin’s essay</a>
+          on treating AI-generated proofs as “raw data.”)</small></p>
+
+      <p>In a way, this is what we mathematical physicists have been doing
+        for decades. We try to understand and prove things that physicists
+        regard as established. Of course, trying to understand why
+        physicists believe something (they may well be wrong) is quite
+        different from trying to make sense of an AI-generated proof.</p>
+
+      <p>The other obvious thing to do is to enlist the help of AI and
+        tackle problems much harder than any we would have attempted
+        before. We might even try to open up a new field of research.
+        I’d like to try that, too. And I think we’re already beginning
+        to see some very nice work along these lines.</p>
+
+      <p class="turn">I must admit that I’ve been thinking mostly of
+        people who’ve been doing research for some time. I still don’t
+        know what advice to give young people who have just started
+        out in research or are about to.</p>
+
+      <p>I must also admit that I’ve taken it for granted that the best AI
+        models will remain available to anyone at very little cost. But
+        isn’t the current price insanely low, considering what it costs
+        to develop these models? And how many people really need an AI
+        that can prove the Haldane conjecture?</p>
+
+      <p>I can easily imagine a time when only researchers with enormous
+        grants, or those who make it through some AI company’s “fair
+        review” process, will have access to the best models. The Math
+        Library of Babel would stop growing (which would be fine with
+        me). But I’d find it very sad if two people were working on the
+        same problem and only one of them could ask the best AI for help.</p>
+
+      <hr>
+
+      <p>I’m well aware that the threat to mathematics is a relatively
+        minor worry compared with the threats to society at large. People
+        may lose their jobs. Cyberattacks may cripple essential
+        infrastructure. If the cryptography on which the internet depends
+        is broken, the whole thing may collapse. And finally, AI may
+        take over.</p>
+
+      <p>I find it utterly frustrating that a handful of AI companies
+        have so much say in all this and the rest of us so little.</p>
+
+      <p>What should we do? And what <em>can</em> we do?</p>
+
+      <p>For the time being, I’ve decided that the best strategy for me
+        may be to have no particular strategy at all. I’ll simply go on
+        being a researcher who loves science, mathematics, culture, human
+        beings, and the whole world we live in, and try to do whatever
+        I can to make our future a little better.</p>
+
+      <div class="ending">
+        <p>I hope I’m heading in the right direction.</p>
+        <p>And anyway, I wish you all a very Happy 2027.</p>
+      </div>
+
+      <footer>
+        <p><strong>AI-use disclosure.</strong> I wrote the entire first
+          draft of this essay myself (in English and French) on
+          December 31, 2026. ChatGPT revised the English throughout,
+          in consultation with me, and prepared the web page. (Thanks!)</p>
+      </footer>
+    </article>
+  </main>
+</body>
+</html>
